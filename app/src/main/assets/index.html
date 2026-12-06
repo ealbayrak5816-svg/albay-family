@@ -43,6 +43,8 @@ h2 a{font-size:12px;color:var(--blue);font-weight:600;cursor:pointer}
 .statc .n{display:block;font-size:22px;font-weight:800;line-height:1}
 .statc .l{font-size:10px;color:var(--mut);margin-top:3px;display:block}
 .splash{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:calc(100vh - 230px);padding:20px 0}
+.familyart{width:100%;max-width:340px;margin-bottom:6px}
+.familyart svg{width:100%;height:auto;filter:drop-shadow(0 10px 30px rgba(0,0,0,.4))}
 .orbit{position:relative;width:240px;height:240px;display:grid;place-items:center;margin-bottom:10px}
 .ring{position:absolute;border-radius:50%;border:1px solid rgba(69,215,232,.18);inset:0}
 .ring.r1{inset:30px;animation:spin 18s linear infinite}
@@ -150,16 +152,56 @@ nav button.on .ni{background:rgba(37,139,255,.22)}
     <div class="iconbtn" onclick="toast('🔔 3 yeni bildirim')">🔔<i class="dot"></i></div>
     <div class="iconbtn" onclick="go('aile')">👤</div>
   </header>
-  <div class="live"><i class="pulse"></i><span><b>Yönetici modu</b> · Konum arka planda sürekli · Sadece sen görüyorsun</span></div>
 
   <main>
     <!-- ANA SAYFA -->
     <section class="page on" id="p-ana">
       <div class="splash">
-        <div class="orbit">
-          <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
-          <div class="sat s1">📍</div><div class="sat s2">💬</div><div class="sat s3">🛡️</div><div class="sat s4">❤️</div>
-          <div class="logomark">👨‍👩‍👧‍👦</div>
+        <div class="familyart">
+          <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="glow" cx="50%" cy="38%" r="60%">
+                <stop offset="0%" stop-color="#1A4C82"/><stop offset="100%" stop-color="#0B1F38" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#123A67"/><stop offset="100%" stop-color="#0D223B"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="160" cy="120" rx="150" ry="110" fill="url(#glow)"/>
+            <!-- heart above -->
+            <path d="M160 34 C160 34 152 25 144 25 C135 25 130 32 130 39 C130 50 160 66 160 66 C160 66 190 50 190 39 C190 32 185 25 176 25 C168 25 160 34 160 34 Z" fill="#E5B95C" opacity=".9"/>
+            <!-- ground -->
+            <ellipse cx="160" cy="210" rx="140" ry="20" fill="url(#ground)"/>
+
+            <!-- DAD -->
+            <g>
+              <rect x="40" y="128" width="46" height="70" rx="22" fill="#258BFF"/>
+              <circle cx="63" cy="110" r="20" fill="#E8B98A"/>
+              <path d="M44 106 a19 19 0 0 1 38 0 l-4 -2 a15 15 0 0 0 -30 0 Z" fill="#3A2A1F"/>
+              <rect x="34" y="150" width="12" height="40" rx="6" fill="#258BFF"/>
+            </g>
+            <!-- MOM -->
+            <g>
+              <path d="M234 132 q24 0 24 30 l0 36 l-48 0 l0 -36 q0 -30 24 -30 Z" fill="#FF7EB6"/>
+              <circle cx="234" cy="110" r="20" fill="#F0C29A"/>
+              <path d="M214 112 a20 20 0 0 1 40 0 q0 -26 -20 -26 q-20 0 -20 26 Z" fill="#5A3A2A"/>
+              <path d="M214 110 q-4 24 2 44 l6 0 q-6 -22 -2 -42 Z" fill="#5A3A2A"/>
+              <rect x="258" y="150" width="12" height="40" rx="6" fill="#FF7EB6"/>
+            </g>
+            <!-- CHILD 1 (boy) -->
+            <g>
+              <rect x="112" y="152" width="34" height="48" rx="16" fill="#45D7E8"/>
+              <circle cx="129" cy="140" r="15" fill="#E8B98A"/>
+              <path d="M115 138 a14 14 0 0 1 28 0 l-3 -2 a11 11 0 0 0 -22 0 Z" fill="#2F2218"/>
+            </g>
+            <!-- CHILD 2 (girl) -->
+            <g>
+              <path d="M184 156 q17 0 17 22 l0 22 l-34 0 l0 -22 q0 -22 17 -22 Z" fill="#9B7BFF"/>
+              <circle cx="184" cy="142" r="15" fill="#F0C29A"/>
+              <path d="M169 144 a15 15 0 0 1 30 0 q0 -20 -15 -20 q-15 0 -15 20 Z" fill="#4A3020"/>
+              <circle cx="169" cy="150" r="5" fill="#4A3020"/><circle cx="199" cy="150" r="5" fill="#4A3020"/>
+            </g>
+          </svg>
         </div>
         <div class="brand">ALBAY <span>FAMILY</span></div>
         <div class="tagline">Ailen her zaman yanında</div>
